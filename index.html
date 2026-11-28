@@ -56,9 +56,9 @@ function route(){
  nav.innerHTML=tabs.map(([k,n])=>`<a href="#${encodeURIComponent(k)}" class="${k===tab?"on":""}"${k===tab?' aria-current="page"':""}>${esc(n)}</a>`).join("");
  app.innerHTML=notebookHeader(archive)+(e?sheet(e):h==="learnings"?learnings():h==="experiments"?experiments():pillar?pillarPage(pillar):winPage());scrollTo(0,0);}
 function notebookHeader(archive){return `<header class="notebook-header"><a class="brand" href="#win">${esc(N.name||"ube’s lab")}</a><a href="#experiments"${archive?' aria-current="page"':""}>Notebook archive</a></header>`}
-function feedbackSource(){return `<a class="source-link" href="#${encodeURIComponent(N.source||"")}">Read Ade’s original feedback</a>`}
+function feedbackSource(){return `<a class="source-link" href="#${encodeURIComponent(N.source||"")}">${esc(N.feedback_link_label||"Read original feedback")}</a>`}
 function winPage(){const w=N.win_condition||{};
- return `<p class="eyebrow">${esc(w.tab)}</p><h1 class="win-title">${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p><p class="win-reminder">${esc(w.reminder)}</p><div class="win-copy">${(w.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join("")}<p>${esc(w.closing)}</p></div><div class="pillar-links">${(N.pillars||[]).map(p=>`<a class="pillar-link" href="#${encodeURIComponent(p.id)}"><strong>${esc(p.tab)}</strong><span>${esc(p.intro)}</span></a>`).join("")}</div><p class="eyebrow">${esc(N.source_label)}</p><details class="original-feedback"><summary>Ade’s final win condition, in full</summary><blockquote>${esc(w.quote)}</blockquote></details>${feedbackSource()}`;
+ return `<p class="eyebrow">${esc(w.tab)}</p><h1 class="win-title">${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p><p class="win-reminder">${esc(w.reminder)}</p><div class="win-copy">${(w.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join("")}<p>${esc(w.closing)}</p></div><div class="pillar-links">${(N.pillars||[]).map(p=>`<a class="pillar-link" href="#${encodeURIComponent(p.id)}"><strong>${esc(p.tab)}</strong><span>${esc(p.intro)}</span></a>`).join("")}</div><p class="eyebrow">${esc(N.source_label)}</p><details class="original-feedback"><summary>${esc(N.feedback_quote_label||"Final win condition, in full")}</summary><blockquote>${esc(w.quote)}</blockquote></details>${feedbackSource()}`;
 }
 function pillarPage(p){return `<p class="eyebrow">${esc(p.tab)}</p><h1>${esc(p.title)}</h1><p class="lead">${esc(p.intro)}</p>${(p.points||[]).map(item=>`<section class="pillar-point"><h2>${esc(item.title)}</h2><p>${esc(item.text)}</p><p class="pillar-reference">${esc((item.references||[]).join(" · "))}</p></section>`).join("")}<p class="eyebrow">${esc(N.source_label)}</p>${feedbackSource()}`}
 function sec(t,c){return c&&(!Array.isArray(c)||c.length)?`<h2>${t}</h2>${Array.isArray(c)?ul(c):`<p>${esc(c)}</p>`}`:""}
@@ -111,7 +111,7 @@ function learningEntries(){
    if(/^Success:/i.test(text)){add(text,e.id,"Success target",true);continue}
    if(/^Experiment idea:|next experiment/i.test(text)){add(text,e.id,"Idea to test",true);continue}
    if(/^Pre-Notes & Thoughts:.*constant/i.test(text)){add(text,e.id,"Method",true);continue}
-   add(text,e.id,e.id===N.source?"Ade’s feedback":research?"Research observation":reflection?"Reflection":"Note");
+   add(text,e.id,e.id===N.source?(N.feedback_note_label||"Feedback"):research?"Research observation":reflection?"Reflection":"Note");
   }
   for(const s of e.shorts||[]){
    const values=[["views",s.views],["engagement",s.engagement],["swipe-away",s.swipe_away]].filter(([,v])=>v!==undefined&&v!=="");

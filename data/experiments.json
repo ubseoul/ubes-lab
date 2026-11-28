@@ -14,9 +14,9 @@
  "experiments": [
   {
    "id": "feedback-ade-win-conditions",
-   "title": "Ade win conditions — six video reviews & final win condition",
+   "title": "Lolu win conditions — six video reviews & final win condition",
    "status": "done",
-   "summary": "Ade’s original feedback: bring your personality to games you enjoy so viewers can have fun with you.",
+   "summary": "Your little brother Lolu’s original feedback: bring your personality to games you enjoy so viewers can have fun with you.",
    "notes": [
     "TOP 3 Vid Review 1 (1st Realistic Ragdoll):\n- too quiet\n- too many clips that could be YouTube shorts, it’s the Netflix second screen effect\n- need some music for this type of content\n- tell people what they’re getting into\n- start with one of these clips then get into the meat of the video\n- add funny clips or memes to keep it engaging\n- I like the cuts to random extreme moments (Realistic Ragdoll engine is crazy 3:38)\n- add sound effects to little moments\n- jacksepticeye happy wheels method\n- for ragdoll niche scale in absurdity\n- I like the personal reactions",
     "TOP 3 Vid Review 2 (barbershop game):\n- cuts could be quicker\n- assume people have an attention span of at most 8 seconds\n- definitely add meme sounds or clips (ohh mah god “he needs some milk!”)\n- Lobby section too long\n- I like the intro with the bowser hair cut\n- use the lobby to introduce you/the game then jump straight into the gameplay after\n- Really like the jokes gives it very much dunkey vibes\n- play with no webcam/with webcam\n- good commentary in this one\n- I like the personal anecdote it makes you very human and personable\n- have a very strong point of view and commit to it like a mf",
@@ -722,7 +722,7 @@
  "notebook": {
   "name": "ube’s lab",
   "source": "feedback-ade-win-conditions",
-  "source_label": "Condensed from Ade’s six video reviews and final win condition",
+  "source_label": "Condensed from your little brother Lolu’s six video reviews and final win condition",
   "win_condition": {
    "tab": "Win condition",
    "title": "Have fun that we can have with you.",
@@ -769,7 +769,7 @@
      },
      {
       "title": "Let the webcam serve you.",
-      "text": "Keep the expressive reactions and movement. Try with and without a webcam; Ade also preferred the rounder frame because it felt more like you.",
+      "text": "Keep the expressive reactions and movement. Try with and without a webcam; Lolu also preferred the rounder frame because it felt more like you.",
       "references": [
        "Top 3 · Review 2",
        "Bottom 3 · Reviews 1 & 2"
@@ -777,7 +777,7 @@
      },
      {
       "title": "Experiment without losing yourself.",
-      "text": "Ade liked your comedy and personal reactions, and warned that the data may be making you overcorrect. Keep finding games that bring out your enjoyment.",
+      "text": "Lolu liked your comedy and personal reactions, and warned that the data may be making you overcorrect. Keep finding games that bring out your enjoyment.",
       "references": [
        "Top 3 · Review 3",
        "Final win condition"
@@ -801,7 +801,7 @@
      },
      {
       "title": "Start with a moment worth joining.",
-      "text": "Open with a compelling clip, then get to the meat of the video. Ade liked the Bowser haircut intro, the Jujutsu opening, and jumping in surprised.",
+      "text": "Open with a compelling clip, then get to the meat of the video. Lolu liked the Bowser haircut intro, the Jujutsu opening, and jumping in surprised.",
       "references": [
        "Top 3 · Reviews 1 & 2",
        "Bottom 3 · Review 3"
@@ -809,7 +809,7 @@
      },
      {
       "title": "Keep the introduction moving.",
-      "text": "The long lobby section lost momentum. The video that went straight into its intro, with memes immediately, worked better for Ade.",
+      "text": "The long lobby section lost momentum. The video that went straight into its intro, with memes immediately, worked better for Lolu.",
       "references": [
        "Top 3 · Review 2",
        "Bottom 3 · Review 2"
@@ -817,7 +817,7 @@
      },
      {
       "title": "Keep what’s working in the packaging.",
-      "text": "Ade liked the thumbnails and title in Bottom 3 Review 3. Keep that feedback alongside the need for a clear opening.",
+      "text": "Lolu liked the thumbnails and title in Bottom 3 Review 3. Keep that feedback alongside the need for a clear opening.",
       "references": [
        "Bottom 3 · Review 3"
       ]
@@ -839,28 +839,28 @@
      },
      {
       "title": "Make a video, not a pile of Shorts.",
-      "text": "Ade’s “Netflix second screen effect” note came up twice: too many disconnected clips can leave the video feeling like background viewing. Give the experience something to follow.",
+      "text": "Lolu’s “Netflix second screen effect” note came up twice: too many disconnected clips can leave the video feeling like background viewing. Give the experience something to follow.",
       "references": [
        "Top 3 · Reviews 1 & 3"
       ]
      },
      {
       "title": "Cut sooner when a moment has run its course.",
-      "text": "Tighten the cuts and the lobby. Ade suggested assuming attention spans of at most 8 seconds; treat that as his editing prompt, not a measured rule.",
+      "text": "Tighten the cuts and the lobby. Lolu suggested assuming attention spans of at most 8 seconds; treat that as his editing prompt, not a measured rule.",
       "references": [
        "Top 3 · Review 2"
       ]
      },
      {
       "title": "Escalate the absurdity.",
-      "text": "For ragdoll videos, scale up the absurdity and cut to extreme moments. Keep a steady increase in intensity even across different rounds. Ade pointed to Jacksepticeye’s Happy Wheels approach.",
+      "text": "For ragdoll videos, scale up the absurdity and cut to extreme moments. Keep a steady increase in intensity even across different rounds. Lolu pointed to Jacksepticeye’s Happy Wheels approach.",
       "references": [
        "Top 3 · Reviews 1 & 3"
       ]
      },
      {
       "title": "Keep the good parts long enough to enjoy.",
-      "text": "Quicker cuts don’t have to mean shorter videos. Ade wished two of the bottom-three videos were longer. Keep the experience moving while giving the fun room.",
+      "text": "Quicker cuts don’t have to mean shorter videos. Lolu wished two of the bottom-three videos were longer. Keep the experience moving while giving the fun room.",
       "references": [
        "Bottom 3 · Reviews 2 & 3"
       ]
@@ -875,7 +875,7 @@
     "points": [
      {
       "title": "Give the video enough sound.",
-      "text": "The first ragdoll review was too quiet and needed music. Ade liked the improved audio later, and the music use in Bottom 3 Review 2.",
+      "text": "The first ragdoll review was too quiet and needed music. Lolu liked the improved audio later, and the music use in Bottom 3 Review 2.",
       "references": [
        "Top 3 · Reviews 1 & 3",
        "Bottom 3 · Review 2"
@@ -883,7 +883,7 @@
      },
      {
       "title": "Use memes and effects with balance.",
-      "text": "Add sounds to little moments, and use funny clips or memes to keep the video engaging. Ade liked the extreme cuts, jokes, and meme sounds, but also flagged one video for having too many memes.",
+      "text": "Add sounds to little moments, and use funny clips or memes to keep the video engaging. Lolu liked the extreme cuts, jokes, and meme sounds, but also flagged one video for having too many memes.",
       "references": [
        "Top 3 · Reviews 1 & 2",
        "Bottom 3 · Review 2"
@@ -891,20 +891,27 @@
      },
      {
       "title": "Use captions intentionally.",
-      "text": "Ade noticed inaccurate captions and suggested possibly saving caption generation for Shorts. Keep that as an option to try.",
+      "text": "Lolu noticed inaccurate captions and suggested possibly saving caption generation for Shorts. Keep that as an option to try.",
       "references": [
        "Top 3 · Review 3"
       ]
      },
      {
       "title": "Keep the Roblox music concern on your radar.",
-      "text": "Ade flagged Roblox music as something to watch for in case of copyright.",
+      "text": "Lolu flagged Roblox music as something to watch for in case of copyright.",
       "references": [
        "Bottom 3 · Review 1"
       ]
      }
     ]
    }
-  ]
+  ],
+  "feedback_author": {
+   "name": "Lolu",
+   "relationship": "your little brother"
+  },
+  "feedback_link_label": "Read Lolu’s original feedback",
+  "feedback_quote_label": "Lolu’s final win condition, in full",
+  "feedback_note_label": "Lolu’s feedback"
  }
 }
