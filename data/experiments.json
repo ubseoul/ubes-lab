@@ -13,6 +13,21 @@
  },
  "experiments": [
   {
+   "id": "feedback-ade-win-conditions",
+   "title": "Ade win conditions — six video reviews & final win condition",
+   "status": "done",
+   "summary": "Ade’s original feedback: bring your personality to games you enjoy so viewers can have fun with you.",
+   "notes": [
+    "TOP 3 Vid Review 1 (1st Realistic Ragdoll):\n- too quiet\n- too many clips that could be YouTube shorts, it’s the Netflix second screen effect\n- need some music for this type of content\n- tell people what they’re getting into\n- start with one of these clips then get into the meat of the video\n- add funny clips or memes to keep it engaging\n- I like the cuts to random extreme moments (Realistic Ragdoll engine is crazy 3:38)\n- add sound effects to little moments\n- jacksepticeye happy wheels method\n- for ragdoll niche scale in absurdity\n- I like the personal reactions",
+    "TOP 3 Vid Review 2 (barbershop game):\n- cuts could be quicker\n- assume people have an attention span of at most 8 seconds\n- definitely add meme sounds or clips (ohh mah god “he needs some milk!”)\n- Lobby section too long\n- I like the intro with the bowser hair cut\n- use the lobby to introduce you/the game then jump straight into the gameplay after\n- Really like the jokes gives it very much dunkey vibes\n- play with no webcam/with webcam\n- good commentary in this one\n- I like the personal anecdote it makes you very human and personable\n- have a very strong point of view and commit to it like a mf",
+    "TOP 3 Vid Review 3:\n- I’m imagining lil black kids watching this on they Moma’s phone while she out shopping at Burlington\n- loving the extreme reactions very high octane stimulating content\n- maybe to save caption generating, save them for the shorts\n- still gives Netflix 2nd screen effect 😕\n- great comedy\n- much better audio\n- data may be making you overcorrect\n- I like the moments when you make it personal and start beefing with other players\n- captions not always accurate\n- I like the steady increase in intensity even though there’s different rounds",
+    "BOTTOM 3 Vid Review 1:\n- I like the webcam movement\n- still need to introduce what tf you’re playing\n- giving let’s play YouTuber\n- may need to watch out for Roblox music in case of copyright\n- horror games are hard bc they need to be handled with a bit more immersion\n- good webcam reactions, I like this border the most\n- I don’t really want to finish since I don’t really know the game and it feels like you’re performing your reactions",
+    "BOTTOM 3 Vid Review 2:\n- straight into the intro very very good\n- good memes instantly\n- I preferred the rounder webcam frame it felt more ube if that makes sense\n- good music use\n- good addition of memes\n- good addition of sound effects\n- a little too many memes, you’ll find a balance\n- wished the video was longer tbh",
+    "BOTTOM 3 Vid Review 3:\n- I liked the intro of the jujutsu video more\n- I liked how you jumped into it surprised\n- Be dramatic, not even MostCritikal is chill\n- wish the videos were longer\n- all of your reactions feel muted (it may help to record earlier in the day if you’re trying to be mindful of noise)\n- good thumbnails and title\n- play this game like you would as a kid, imagine your viewers as your friends and they’re watching you on discord or literally with you",
+    "WIN CONDITION:\nYOU ARE NATURALLY FUNNY AND ENTERTAINING TO WATCH. At this stage, YouTube is experimenting with you as a creator, so you should be an experimenting creator. Let yourself play this games as someone playing Roblox having fun that just so happens to have a webcam, and take us along for the ride. The world is chronically online, so let yourself be as chronically online too. The ragdoll content is cool, but the appeal isn’t the the game, it’s the life you bring to it, and the personality of every Jerry that you give. Roblox appeals to all ages because anyone can still feel like a kid playing it. Kids have a short ass attention span, and if they feel like they could imagine some shit better than you can, they will and will go to the next video. So be a kid too. We know you’re a content creator and will view you as such, but if you play into it it makes it hard to suspend disbelief so we can come along with you for whatever game you’re playing. Your win condition isn’t finding the perfect combination of video components to maintain viewer retention, it’s finding games that you’d like to play that you can have enough fun with to bring a level of personality and enjoyment to it where we can have fun WITH you, as if we were playing through you."
+   ]
+  },
+  {
    "id": "reflections-stw-1",
    "title": "prince ube clips STW experiment 1 results & Research for Exp 2",
    "status": "done",
@@ -703,5 +718,186 @@
    "text": "Conflict promised in second 1",
    "source": "reflections-stw-1"
   }
- ]
+ ],
+ "notebook": {
+  "name": "ube’s lab",
+  "source": "feedback-ade-win-conditions",
+  "source_label": "Condensed from Ade’s six video reviews and final win condition",
+  "win_condition": {
+   "tab": "Win condition",
+   "title": "Have fun that we can have with you.",
+   "lead": "Find games you want to play. Bring enough personality and enjoyment that watching feels like playing through you.",
+   "reminder": "You are naturally funny and entertaining to watch.",
+   "paragraphs": [
+    "Play Roblox like someone having fun who happens to have a webcam. Let us join you, the way friends would on Discord or sitting beside you.",
+    "The appeal is the life you bring to the game: your reactions, your point of view, your jokes, and the personality you give every Jerry.",
+    "Let yourself be a kid again. Choose games that make you curious, surprised, dramatic, or playful, and take us along for the ride."
+   ],
+   "closing": "Keep experimenting. Use the video components to support the fun; don’t let the search for perfect retention make you overcorrect.",
+   "quote": "Your win condition isn’t finding the perfect combination of video components to maintain viewer retention, it’s finding games that you’d like to play that you can have enough fun with to bring a level of personality and enjoyment to it where we can have fun WITH you, as if we were playing through you."
+  },
+  "pillars": [
+   {
+    "id": "play",
+    "tab": "Play",
+    "title": "Bring your personality.",
+    "intro": "Enjoy the game enough that we can enjoy it with you.",
+    "points": [
+     {
+      "title": "Play like your friends are there.",
+      "text": "Choose games you want to play. Be playful and let the audience feel as if they’re on Discord with you.",
+      "references": [
+       "Final win condition",
+       "Bottom 3 · Review 3"
+      ]
+     },
+     {
+      "title": "React fully, and mean it.",
+      "text": "Let surprise and dramatic reactions happen. Keep them personal rather than performed; horror needs room for immersion. If noise makes you hold back, try recording earlier in the day.",
+      "references": [
+       "Top 3 · Review 3",
+       "Bottom 3 · Reviews 1 & 3"
+      ]
+     },
+     {
+      "title": "Have a point of view.",
+      "text": "Commit to your take. Keep the personal anecdotes, jokes, commentary, and playful beef with other players. Give every Jerry a personality.",
+      "references": [
+       "Top 3 · Reviews 1–3",
+       "Final win condition"
+      ]
+     },
+     {
+      "title": "Let the webcam serve you.",
+      "text": "Keep the expressive reactions and movement. Try with and without a webcam; Ade also preferred the rounder frame because it felt more like you.",
+      "references": [
+       "Top 3 · Review 2",
+       "Bottom 3 · Reviews 1 & 2"
+      ]
+     },
+     {
+      "title": "Experiment without losing yourself.",
+      "text": "Ade liked your comedy and personal reactions, and warned that the data may be making you overcorrect. Keep finding games that bring out your enjoyment.",
+      "references": [
+       "Top 3 · Review 3",
+       "Final win condition"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "openings",
+    "tab": "Openings",
+    "title": "Invite us into the game.",
+    "intro": "Give us a reason to care, then get into the action.",
+    "points": [
+     {
+      "title": "Tell us what we’re getting into.",
+      "text": "Introduce the game and what’s happening so viewers can follow you into it. Use the lobby to introduce you and the game, then move straight to gameplay.",
+      "references": [
+       "Top 3 · Reviews 1 & 2",
+       "Bottom 3 · Review 1"
+      ]
+     },
+     {
+      "title": "Start with a moment worth joining.",
+      "text": "Open with a compelling clip, then get to the meat of the video. Ade liked the Bowser haircut intro, the Jujutsu opening, and jumping in surprised.",
+      "references": [
+       "Top 3 · Reviews 1 & 2",
+       "Bottom 3 · Review 3"
+      ]
+     },
+     {
+      "title": "Keep the introduction moving.",
+      "text": "The long lobby section lost momentum. The video that went straight into its intro, with memes immediately, worked better for Ade.",
+      "references": [
+       "Top 3 · Review 2",
+       "Bottom 3 · Review 2"
+      ]
+     },
+     {
+      "title": "Keep what’s working in the packaging.",
+      "text": "Ade liked the thumbnails and title in Bottom 3 Review 3. Keep that feedback alongside the need for a clear opening.",
+      "references": [
+       "Bottom 3 · Review 3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pacing",
+    "tab": "Pacing",
+    "title": "Build a ride worth staying for.",
+    "intro": "Keep momentum, give moments a purpose, and let the intensity grow.",
+    "points": [
+     {
+      "title": "Make a video, not a pile of Shorts.",
+      "text": "Ade’s “Netflix second screen effect” note came up twice: too many disconnected clips can leave the video feeling like background viewing. Give the experience something to follow.",
+      "references": [
+       "Top 3 · Reviews 1 & 3"
+      ]
+     },
+     {
+      "title": "Cut sooner when a moment has run its course.",
+      "text": "Tighten the cuts and the lobby. Ade suggested assuming attention spans of at most 8 seconds; treat that as his editing prompt, not a measured rule.",
+      "references": [
+       "Top 3 · Review 2"
+      ]
+     },
+     {
+      "title": "Escalate the absurdity.",
+      "text": "For ragdoll videos, scale up the absurdity and cut to extreme moments. Keep a steady increase in intensity even across different rounds. Ade pointed to Jacksepticeye’s Happy Wheels approach.",
+      "references": [
+       "Top 3 · Reviews 1 & 3"
+      ]
+     },
+     {
+      "title": "Keep the good parts long enough to enjoy.",
+      "text": "Quicker cuts don’t have to mean shorter videos. Ade wished two of the bottom-three videos were longer. Keep the experience moving while giving the fun room.",
+      "references": [
+       "Bottom 3 · Reviews 2 & 3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "tab": "Sound & edits",
+    "title": "Make the moments land.",
+    "intro": "Let music, sound, memes, and captions support your reactions.",
+    "points": [
+     {
+      "title": "Give the video enough sound.",
+      "text": "The first ragdoll review was too quiet and needed music. Ade liked the improved audio later, and the music use in Bottom 3 Review 2.",
+      "references": [
+       "Top 3 · Reviews 1 & 3",
+       "Bottom 3 · Review 2"
+      ]
+     },
+     {
+      "title": "Use memes and effects with balance.",
+      "text": "Add sounds to little moments, and use funny clips or memes to keep the video engaging. Ade liked the extreme cuts, jokes, and meme sounds, but also flagged one video for having too many memes.",
+      "references": [
+       "Top 3 · Reviews 1 & 2",
+       "Bottom 3 · Review 2"
+      ]
+     },
+     {
+      "title": "Use captions intentionally.",
+      "text": "Ade noticed inaccurate captions and suggested possibly saving caption generation for Shorts. Keep that as an option to try.",
+      "references": [
+       "Top 3 · Review 3"
+      ]
+     },
+     {
+      "title": "Keep the Roblox music concern on your radar.",
+      "text": "Ade flagged Roblox music as something to watch for in case of copyright.",
+      "references": [
+       "Bottom 3 · Review 1"
+      ]
+     }
+    ]
+   }
+  ]
+ }
 }

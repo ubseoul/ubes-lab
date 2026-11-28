@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>Experiments</title>
+<title>ube’s lab</title>
 <style>
 :root{--ink:#37352f;--mute:#9b9a97;--line:rgba(55,53,47,.09);--hover:#f1f1ef;--callout:#f7f6f3;box-sizing:border-box;color-scheme:light}
 *{box-sizing:border-box}
@@ -27,30 +27,40 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 .short{border-left:3px solid var(--ink);padding:2px 0 2px 14px;margin:10px 0}.short span{color:var(--mute);font-size:14px}
 .cols{display:grid;gap:0 28px;grid-template-columns:1fr 1fr}@media(max-width:480px){.cols{grid-template-columns:1fr}}
 .back{font-size:14px;color:var(--mute);text-decoration:none;display:inline-block;margin-bottom:28px}
-nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}
-nav a{flex:1;text-align:center;padding:14px 4px;font-size:14px;text-decoration:none;color:var(--mute)}nav a.on{color:var(--ink);font-weight:600}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;overflow-x:auto;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0);z-index:2}
+nav a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px 4px;font-size:14px;line-height:1.35;text-decoration:none;color:#6c675e;overflow-wrap:anywhere}nav a.on{color:var(--ink);font-weight:600;background:var(--callout);box-shadow:inset 0 2px var(--ink)}
 a:focus-visible{outline:2px solid #2383e2;outline-offset:2px}
 .m{color:var(--mute);font-size:15px}.ph{width:100%;border-radius:4px;border:1px solid var(--line);margin:8px 0}
 .category-jumps{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 32px}.category-jumps button{font:inherit;font-size:14px;color:var(--ink);background:var(--callout);border:1px solid var(--line);border-radius:6px;padding:8px 12px;cursor:pointer;text-align:left}.category-jumps button:hover{background:var(--hover)}
+.notebook-header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:52px;font-size:14px}.notebook-header a{color:#6c675e;text-decoration:none}.notebook-header a:hover{text-decoration:underline}.notebook-header .brand{font-weight:600;color:var(--ink)}.eyebrow{font-size:14px;color:#6c675e;margin-bottom:12px}.win-title{font-size:clamp(38px,7vw,58px);letter-spacing:-.035em;line-height:1.08;margin-bottom:24px}.lead{font-size:20px;line-height:1.55;margin-bottom:28px}.win-reminder{font-size:18px;font-weight:600;background:var(--callout);padding:20px;border-radius:8px;margin:24px 0}.win-copy p{margin:0 0 18px}.pillar-links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:32px 0}.pillar-link{padding:18px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}.pillar-link:hover{background:var(--hover)}.pillar-link strong{display:block;margin-bottom:6px}.pillar-link span{display:block;font-size:14px;color:#6c675e}.source-link{font-size:14px;color:#6c675e;text-underline-offset:3px}.pillar-point{padding:24px 0;border-top:1px solid var(--line)}.pillar-point h2{font-size:21px;margin:0 0 8px}.pillar-point p{margin:0 0 12px}.pillar-reference{font-size:14px;color:#6c675e}.original-feedback{margin:32px 0}.original-feedback summary{cursor:pointer;font-size:15px;font-weight:500}.original-feedback blockquote{margin:16px 0;border-left:3px solid var(--line);padding-left:18px}.archive-note{white-space:pre-line}.archive-links{display:flex;flex-wrap:wrap;gap:16px;margin:20px 0 28px;font-size:14px}.archive-links a{color:#57534b}@media(max-width:400px){.pillar-links{grid-template-columns:1fr}main{padding-top:28px}.notebook-header{margin-bottom:36px}}
 button:focus-visible,summary:focus-visible{outline:2px solid #2383e2;outline-offset:3px}.learning-category{scroll-margin-top:24px;margin:36px 0}.learning-category h2{margin-bottom:16px}.learning-count{font-size:14px;font-weight:400;color:var(--mute);margin-left:8px}.learning-note{border-top:1px solid var(--line);padding:16px 0;overflow-wrap:anywhere}.learning-note p{white-space:pre-line}.learning-note.avoid{border-left:3px solid #b94b45;padding-left:12px}.learning-meta{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:14px}.learning-meta a{color:#57534b;text-underline-offset:3px}.learning-kind{color:#6c675e;font-size:14px}.learning-kind.avoid{color:#9d302b}.learning-category details{margin-top:12px;background:var(--callout);border-radius:6px;padding:12px 16px}.learning-category summary{cursor:pointer;font-size:15px;font-weight:500}.learning-category details .learning-note:first-of-type{margin-top:12px}.learning-category details .learning-note:last-child{padding-bottom:0}
 </style></head><body><main id="app"></main><nav id="nav"></nav>
 <script>
-let G={},E=[],C=[];
-const TABS=[["plan","Plan"],["experiments","Experiments"],["learnings","Learnings"]];
+let G={},E=[],C=[],N={};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const ul=a=>a&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
 const L={planned:"Planned",running:"Running",done:"Done",refine:"Refine and rerun",invalidated:"Results invalid",worked:"Worked",failed:"Failed",inconclusive:"Inconclusive"};
 const tag=s=>`<span class="tag t-${esc(s)}">${esc(L[s]||s)}</span>`;
 async function load(){
- try{const d=await (await fetch("data/experiments.json?"+Date.now())).json();G=d.goal||{};E=d.experiments||[];C=d.checklist||[];}
+ try{const d=await (await fetch("data/experiments.json?"+Date.now())).json();G=d.goal||{};E=d.experiments||[];C=d.checklist||[];N=d.notebook||{};}
  catch(e){app.innerHTML="<p>Could not load data/experiments.json.</p>";return}
  route();}
 function route(){
- let h=decodeURIComponent(location.hash.slice(1))||"plan";
+ let h=decodeURIComponent(location.hash.slice(1))||"win";
+ if(h==="plan"){h="win";history.replaceState(null,"","#win")}
  if(h==="checklist"){h="learnings";history.replaceState(null,"","#learnings")}
- const e=E.find(x=>x.id===h);const tab=h==="learnings"?"learnings":h==="experiments"||e?"experiments":"plan";
- nav.innerHTML=TABS.map(([k,n])=>`<a href="#${k}" class="${k===tab?"on":""}">${n}</a>`).join("");
- app.innerHTML=e?sheet(e):tab==="plan"?plan():tab==="learnings"?learnings():experiments();scrollTo(0,0);}
+ const e=E.find(x=>x.id===h),pillar=(N.pillars||[]).find(x=>x.id===h);
+ const archive=!!e||h==="experiments"||h==="learnings";
+ const tab=archive?null:pillar?.id||"win";
+ const tabs=[["win",N.win_condition?.tab||"Win condition"],...(N.pillars||[]).map(p=>[p.id,p.tab])];
+ nav.innerHTML=tabs.map(([k,n])=>`<a href="#${encodeURIComponent(k)}" class="${k===tab?"on":""}"${k===tab?' aria-current="page"':""}>${esc(n)}</a>`).join("");
+ app.innerHTML=notebookHeader(archive)+(e?sheet(e):h==="learnings"?learnings():h==="experiments"?experiments():pillar?pillarPage(pillar):winPage());scrollTo(0,0);}
+function notebookHeader(archive){return `<header class="notebook-header"><a class="brand" href="#win">${esc(N.name||"ube’s lab")}</a><a href="#experiments"${archive?' aria-current="page"':""}>Notebook archive</a></header>`}
+function feedbackSource(){return `<a class="source-link" href="#${encodeURIComponent(N.source||"")}">Read Ade’s original feedback</a>`}
+function winPage(){const w=N.win_condition||{};
+ return `<p class="eyebrow">${esc(w.tab)}</p><h1 class="win-title">${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p><p class="win-reminder">${esc(w.reminder)}</p><div class="win-copy">${(w.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join("")}<p>${esc(w.closing)}</p></div><div class="pillar-links">${(N.pillars||[]).map(p=>`<a class="pillar-link" href="#${encodeURIComponent(p.id)}"><strong>${esc(p.tab)}</strong><span>${esc(p.intro)}</span></a>`).join("")}</div><p class="eyebrow">${esc(N.source_label)}</p><details class="original-feedback"><summary>Ade’s final win condition, in full</summary><blockquote>${esc(w.quote)}</blockquote></details>${feedbackSource()}`;
+}
+function pillarPage(p){return `<p class="eyebrow">${esc(p.tab)}</p><h1>${esc(p.title)}</h1><p class="lead">${esc(p.intro)}</p>${(p.points||[]).map(item=>`<section class="pillar-point"><h2>${esc(item.title)}</h2><p>${esc(item.text)}</p><p class="pillar-reference">${esc((item.references||[]).join(" · "))}</p></section>`).join("")}<p class="eyebrow">${esc(N.source_label)}</p>${feedbackSource()}`}
 function sec(t,c){return c&&(!Array.isArray(c)||c.length)?`<h2>${t}</h2>${Array.isArray(c)?ul(c):`<p>${esc(c)}</p>`}`:""}
 function plan(){
  return `<div class="icon">🎯</div><h1>${esc(G.mission)}</h1>
@@ -101,7 +111,7 @@ function learningEntries(){
    if(/^Success:/i.test(text)){add(text,e.id,"Success target",true);continue}
    if(/^Experiment idea:|next experiment/i.test(text)){add(text,e.id,"Idea to test",true);continue}
    if(/^Pre-Notes & Thoughts:.*constant/i.test(text)){add(text,e.id,"Method",true);continue}
-   add(text,e.id,research?"Research observation":reflection?"Reflection":"Note");
+   add(text,e.id,e.id===N.source?"Ade’s feedback":research?"Research observation":reflection?"Reflection":"Note");
   }
   for(const s of e.shorts||[]){
    const values=[["views",s.views],["engagement",s.engagement],["swipe-away",s.swipe_away]].filter(([,v])=>v!==undefined&&v!=="");
@@ -126,13 +136,13 @@ function learnings(){
  ${categories.length?`<div class="category-jumps" aria-label="Learning categories">${categories.map(c=>`<button type="button" onclick="document.getElementById('learning-${c.id}').scrollIntoView({behavior:'smooth'})">${esc(c.title)}</button>`).join("")}</div>`:"<p>No learnings recorded yet.</p>"}
  ${categories.map(c=>{const notes=c.items.filter(x=>!x.testing),tests=c.items.filter(x=>x.testing);return `<section class="learning-category" id="learning-${c.id}" aria-labelledby="heading-${c.id}"><h2 id="heading-${c.id}">${esc(c.title)}<span class="learning-count">${c.items.length}</span></h2>${notes.map(learningNote).join("")}${tests.length?`<details><summary>Ideas & methods to test (${tests.length})</summary>${tests.map(learningNote).join("")}</details>`:""}</section>`}).join("")}`;
 }
-function experiments(){return `<div class="icon">🧪</div><h1>Experiments</h1><hr>${E.map(e=>`<a class="row" href="#${encodeURIComponent(e.id)}"><span>📄</span><span><span class="t">${esc(e.title)}</span>${tag(e.status)}<span class="s">${esc(e.summary||"")}</span></span></a>`).join("")}`;}
+function experiments(){return `<div class="icon">🧪</div><h1>Notebook archive</h1><p class="m">Original experiments, results, research, and feedback.</p><div class="archive-links"><a href="#learnings">Earlier categorized learnings</a></div><hr>${E.map(e=>`<a class="row" href="#${encodeURIComponent(e.id)}"><span>📄</span><span><span class="t">${esc(e.title)}</span>${tag(e.status)}<span class="s">${esc(e.summary||"")}</span></span></a>`).join("")}`;}
 function sheet(e){const i=e.insights;
- return `<a class="back" href="#experiments">← Experiments</a><div class="icon">📄</div><h1>${esc(e.title)}</h1>
+ return `<a class="back" href="#experiments">Notebook archive</a><div class="icon">📄</div><h1>${esc(e.title)}</h1>
  <div class="prop"><span>Status</span><span>${tag(e.status).replace(' class="tag',' style="margin:0" class="tag')}</span></div>${e.date?`<div class="prop"><span>Date</span><span>${esc(e.date)}</span></div>`:""}<hr>
  ${sec("Hypothesis",e.hypothesis)}${sec("Method",e.method)}
  ${e.shorts?.length?`<h2>Posts</h2>${e.shorts.map(s=>`<div class="short"><span>Short ${s.n}${s.views?" · "+esc(s.views)+" views":""}${s.engagement?" · "+esc(s.engagement)+" engagement":""}${s.swipe_away?" · "+esc(s.swipe_away)+" swipe-away":""}</span><br>${esc(s.concept)}</div>`).join("")}`:""}
  ${sec("Results",e.results)}${i?`<div class="cols"><div>${sec("Do",i.do)}</div><div>${sec("Avoid",i.avoid)}</div></div>`:""}
- ${sec("Notes",e.notes)}${sec("Conclusion",e.conclusion)}${sec("Next steps",e.next_steps)}${(e.photos||[]).length?`<h2>Original notes</h2>${e.photos.map(p=>`<a href="${esc(p.file)}" target="_blank"><img class="ph" src="${esc(p.file)}" alt="${esc(p.caption||e.title)}" loading="lazy"></a>`).join("")}`:""}`;}
+ ${e.notes?.length?`<h2>Notes</h2><ul>${e.notes.map(n=>`<li class="archive-note">${esc(n)}</li>`).join("")}</ul>`:""}${sec("Conclusion",e.conclusion)}${sec("Next steps",e.next_steps)}${(e.photos||[]).length?`<h2>Original notes</h2>${e.photos.map(p=>`<a href="${esc(p.file)}" target="_blank"><img class="ph" src="${esc(p.file)}" alt="${esc(p.caption||e.title)}" loading="lazy"></a>`).join("")}`:""}`;}
 addEventListener("hashchange",route);load();
 </script></body></html>
